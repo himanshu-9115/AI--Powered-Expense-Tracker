@@ -1,0 +1,18 @@
+export const Catogeries = [
+  { name: "Food & Dining", color: "#FF5722", icon: "🍔" },           
+  { name: "Housing", color: "#2E7D32", icon: "🏠" },                 
+  { name: "Transportation", color: "#0288D1", icon: "🚇" },          
+  { name: "Entertainment", color: "#E50914", icon: "📺" },           
+  { name: "Utilities", color: "#FFD600", icon: "💡" },              
+  { name: "Phone", color: "#1976D2", icon: "📱" },                   
+  { name: " Withdraw", color: "#00E676", icon: "🏧" },               
+  { name: "Family", color: "#EC407A", icon: "👨‍👩‍👧‍👦" },                  
+  { name: " CreditCard", color: "#78909C", icon: "💳" },            
+  { name: "Education", color: "#8E24AA", icon: "📚" },               
+  { name: "Nature & Environment", color: "#4CAF50", icon: "🌱" },    
+  { name: "Medical", color: "#00BFA5", icon: "🏥" },                  
+  { name: "Insurance", color: "#7E57C2", icon: "❤️‍🔥" },                 
+  { name: " Science & Space", color: "#0D47A1", icon: "🔭" },         
+  { name: "Crafting & DIY", color: "#FFB300", icon: "📐" },           
+  { name: "  Artificial Intelligence", color: "#00E5FF", icon: "🧠" },
+];
